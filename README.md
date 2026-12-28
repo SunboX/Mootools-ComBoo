@@ -1,6 +1,8 @@
 ComBoo, Comboboxes for Mootools
 ===
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 With ComBoo you can easily replace any Combobox (Select Box, Dropdown) in your site.
 Every replaced Combobox is full styleable and hast more Features like Open/Close Control through JavaScript.
 It requires Mootools and is tested with v1.2.3.
